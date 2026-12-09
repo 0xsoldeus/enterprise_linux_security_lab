@@ -1,0 +1,4 @@
+/.lab/
+/.venv/
+__pycache__/
+*.iso
